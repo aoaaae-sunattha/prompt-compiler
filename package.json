@@ -1,0 +1,21 @@
+{
+  "name": "prompt-compiler",
+  "version": "1.0.0",
+  "description": "Node.js ESM CLI that assembles, validates, and outputs system prompts for multiple LLM targets from a single source of truth. Modular blocks compiled per target.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["Node.js ESM", "prompt-engineering", "CLI", "multi-target", "LLM"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "inquirer": "^13.4.2"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
